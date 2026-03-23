@@ -1,0 +1,10 @@
+{
+  "name": "aurelia2-claude-plugin",
+  "version": "1.0.0",
+  "description": "Aurelia 2 framework expertise — bindings, components, router, forms, validation, i18n, dialog, and migration from v1.",
+  "author": "Masoud<hej@masoudb.com>",
+  "license": "MIT",
+  "skills": [
+    "skills/aurelia-2-framework-skill"
+  ]
+}
