@@ -59,4 +59,3 @@ Reference files are distilled from the [official Aurelia 2 docs](https://docs.au
 ## License
 
 MIT
-# aurelia2-claude-plugin
